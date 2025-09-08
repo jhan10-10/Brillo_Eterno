@@ -1,0 +1,86 @@
+.sobre-nosotros-section {
+  background: #ffffff; /* Fondo blanco para transición suave */
+  color: #333;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.sobre-nosotros-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sobre-nosotros-section h2 {
+  font-size: 36px;
+  margin-bottom: 24px;
+  font-weight: 700;
+  color: #764ba2; /* Color principal acorde con header */
+}
+
+.sobre-nosotros-section .intro,
+.sobre-nosotros-section .mission {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 32px auto;
+}
+
+.sobre-nosotros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.nosotros-card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 24px 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.nosotros-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.nosotros-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #764ba2;
+}
+
+.nosotros-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sobre-nosotros-section h2 {
+    font-size: 28px;
+  }
+  .sobre-nosotros-section .intro,
+  .sobre-nosotros-section .mission {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sobre-nosotros-grid {
+    gap: 16px;
+  }
+  .sobre-nosotros-section h2 {
+    font-size: 24px;
+  }
+}
