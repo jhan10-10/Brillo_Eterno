@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/brillo-eterno/static/css/main.6df74887.css",
+    "main.js": "/brillo-eterno/static/js/main.80816424.js",
+    "static/js/453.25eae9b0.chunk.js": "/brillo-eterno/static/js/453.25eae9b0.chunk.js",
+    "index.html": "/brillo-eterno/index.html",
+    "main.6df74887.css.map": "/brillo-eterno/static/css/main.6df74887.css.map",
+    "main.80816424.js.map": "/brillo-eterno/static/js/main.80816424.js.map",
+    "453.25eae9b0.chunk.js.map": "/brillo-eterno/static/js/453.25eae9b0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6df74887.css",
+    "static/js/main.80816424.js"
+  ]
+}
