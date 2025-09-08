@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/brillo-eterno/static/css/main.6df74887.css",
-    "main.js": "/brillo-eterno/static/js/main.80816424.js",
-    "static/js/453.25eae9b0.chunk.js": "/brillo-eterno/static/js/453.25eae9b0.chunk.js",
-    "index.html": "/brillo-eterno/index.html",
-    "main.6df74887.css.map": "/brillo-eterno/static/css/main.6df74887.css.map",
-    "main.80816424.js.map": "/brillo-eterno/static/js/main.80816424.js.map",
-    "453.25eae9b0.chunk.js.map": "/brillo-eterno/static/js/453.25eae9b0.chunk.js.map"
+    "main.css": "/Brillo_Eternoo/static/css/main.6df74887.css",
+    "main.js": "/Brillo_Eternoo/static/js/main.bc36701a.js",
+    "static/js/453.25eae9b0.chunk.js": "/Brillo_Eternoo/static/js/453.25eae9b0.chunk.js",
+    "index.html": "/Brillo_Eternoo/index.html",
+    "main.6df74887.css.map": "/Brillo_Eternoo/static/css/main.6df74887.css.map",
+    "main.bc36701a.js.map": "/Brillo_Eternoo/static/js/main.bc36701a.js.map",
+    "453.25eae9b0.chunk.js.map": "/Brillo_Eternoo/static/js/453.25eae9b0.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6df74887.css",
-    "static/js/main.80816424.js"
+    "static/js/main.bc36701a.js"
   ]
 }
